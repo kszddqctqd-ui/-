@@ -1,0 +1,9 @@
+/* 智莽行书 - 优先使用系统回退字体
+   如需自定义字体，请将 ZhiMangXing.woff2 放入 public/fonts/ 目录 */
+@font-face {
+  font-family: 'ZhiMangXing';
+  font-style: normal;
+  font-weight: 400;
+  src: local('ZhiMangXing'), local('志莽行书'), local('ZhiMangXing-Regular');
+  font-display: swap;
+}

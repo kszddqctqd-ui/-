@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1410"/>
+      <stop offset="50%" style="stop-color:#2a2218"/>
+      <stop offset="100%" style="stop-color:#1a1410"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5e6b8"/>
+      <stop offset="50%" style="stop-color:#c9a05c"/>
+      <stop offset="100%" style="stop-color:#8b6914"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="260" text-anchor="middle" font-size="72" fill="url(#gold)" font-family="serif" letter-spacing="0.15em">菩提苑 · 八字精批</text>
+  <text x="600" y="340" text-anchor="middle" font-size="28" fill="#c9a05c88" font-family="serif" letter-spacing="0.2em">心诚则灵 · 一念慈悲 福报自来</text>
+  <line x1="400" y1="380" x2="800" y2="380" stroke="#c9a05c33" stroke-width="1"/>
+</svg>
